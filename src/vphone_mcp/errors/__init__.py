@@ -1,0 +1,68 @@
+"""
+Error handling for vPhone MCP.
+
+Defines custom exceptions and error mapping between bridge protocol errors
+and MCP tool responses.
+"""
+
+from vphone_mcp.errors.exceptions import (
+    AuthenticationError,
+    ConcurrencyLimitError,
+    ConfigurationError,
+    ConnectionError,
+    ConnectionLostError,
+    ConnectionTimeoutError,
+    ConnectionUnavailableError,
+    ERROR_CODE_MAP,
+    FileNotFoundError,
+    FileSystemError,
+    FileTooLargeError,
+    GuestCommandError,
+    GuestError,
+    HandshakeError,
+    NotConnectedError,
+    PathSecurityError,
+    PreviewRequiredError,
+    ProtocolError,
+    RateLimitError,
+    RequestCancelledError,
+    RequestError,
+    RequestTimeoutError,
+    SecurityError,
+    SignatureError,
+    SymlinkError,
+    VPhoneError,
+    create_error_response,
+    error_from_code,
+)
+
+__all__ = [
+    "VPhoneError",
+    "ConnectionError",
+    "NotConnectedError",
+    "ConnectionTimeoutError",
+    "ConnectionLostError",
+    "ConnectionUnavailableError",
+    "HandshakeError",
+    "RequestError",
+    "RequestTimeoutError",
+    "RequestCancelledError",
+    "ProtocolError",
+    "SecurityError",
+    "AuthenticationError",
+    "PathSecurityError",
+    "RateLimitError",
+    "SignatureError",
+    "FileSystemError",
+    "FileNotFoundError",
+    "FileTooLargeError",
+    "SymlinkError",
+    "PreviewRequiredError",
+    "GuestError",
+    "GuestCommandError",
+    "ConfigurationError",
+    "ConcurrencyLimitError",
+    "create_error_response",
+    "error_from_code",
+    "ERROR_CODE_MAP",
+]
